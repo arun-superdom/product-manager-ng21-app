@@ -4,6 +4,7 @@ import { ListProducts } from './products/components/list-products/list-products'
 import { About } from './about/components/about/about';
 import { AddProduct } from './products/components/add-product/add-product';
 import { ProductDetails } from './products/components/product-details/product-details';
+import { Messenger } from './messenger/components/messenger/messenger';
 
 // routing configuration for the app
 export const routes: Routes = [
@@ -12,4 +13,5 @@ export const routes: Routes = [
   { path: 'products/add', component: AddProduct },
   { path: 'products/:id', component: ProductDetails }, // id is the url param
   { path: 'about', component: About },
+  { path: 'messenger', component: Messenger },
 ];
