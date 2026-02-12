@@ -21,4 +21,14 @@ export class Product {
     // 3. get the response from the backend API
     // 4. send the response back to the component
   }
+
+  addProduct(productData: any) {
+    console.log('Adding product: ', productData);
+    return this.http.post('http://localhost:3000/api/v1/products', productData);
+  }
+
+  getProductById(productId: string) {
+    console.log(productId);
+    return this.http.get('http://localhost:3000/api/v1/products/' + productId);
+  }
 }
